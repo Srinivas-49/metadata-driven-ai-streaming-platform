@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 1110" width="1900" height="1110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<marker id="m_data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="m_ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="m_fail" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="m_obs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="m_sec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="1900" height="1110" fill="#ffffff"/>
+<text x="36" y="54" font-size="30" font-weight="800" fill="#0f172a">Metadata-Driven Retrieval Platform · System Design</text>
+<text x="36" y="82" font-size="15.5" fill="#64748b">Governed RAG: provenance-tracked lakehouse ingestion, permission-scoped hybrid retrieval, cited answers or abstention</text>
+<rect x="1622" y="34" width="242" height="28" rx="14" fill="#0f172a"/><text x="1743" y="53" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing=".5">INGEST PATH + QUERY PATH</text>
+<rect x="30" y="125" width="285" height="690" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="44" y="114" width="160" height="22" rx="11" fill="#fff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="54" y="129" font-size="11.5" font-weight="700" fill="#94a3b8" letter-spacing=".6">SOURCES · CALLERS</text>
+<rect x="340" y="125" width="1530" height="940" rx="16" fill="#f5faff" stroke="#0078d4" stroke-width="1.6" stroke-dasharray="0"/>
+<rect x="354" y="114" width="378" height="22" rx="11" fill="#fff" stroke="#0078d4" stroke-width="1.2"/>
+<text x="364" y="129" font-size="11.5" font-weight="700" fill="#0078d4" letter-spacing=".6">AZURE SUBSCRIPTION · RG-RETRIEVAL-{DEV|PROD}</text>
+<rect x="365" y="160" width="330" height="420" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="379" y="149" width="224" height="22" rx="11" fill="#fff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="389" y="164" font-size="11.5" font-weight="700" fill="#cbd5e1" letter-spacing=".6">METADATA-DRIVEN INGESTION</text>
+<rect x="720" y="160" width="1120" height="420" rx="16" fill="#fffaf8" stroke="#ff3621" stroke-width="1.6" stroke-dasharray="0"/>
+<rect x="734" y="149" width="281" height="22" rx="11" fill="#fff" stroke="#ff3621" stroke-width="1.2"/>
+<text x="744" y="164" font-size="11.5" font-weight="700" fill="#ff3621" letter-spacing=".6">AZURE DATABRICKS · UNITY CATALOG</text>
+<rect x="740" y="300" width="1080" height="262" rx="16" fill="#f6fffb" stroke="#047857" stroke-width="1.6" stroke-dasharray="7 4"/>
+<rect x="754" y="289" width="184" height="22" rx="11" fill="#fff" stroke="#047857" stroke-width="1.2"/>
+<text x="764" y="304" font-size="11.5" font-weight="700" fill="#047857" letter-spacing=".6">DELTA LAKE MEDALLION</text>
+<rect x="365" y="610" width="1475" height="265" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="379" y="599" width="265" height="22" rx="11" fill="#fff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="389" y="614" font-size="11.5" font-weight="700" fill="#cbd5e1" letter-spacing=".6">RETRIEVAL SERVICE · QUERY PATH</text>
+<rect x="365" y="905" width="700" height="135" rx="16" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="379" y="894" width="192" height="22" rx="11" fill="#fff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="389" y="909" font-size="11.5" font-weight="700" fill="#7c3aed" letter-spacing=".6">DELIVERY &amp; GOVERNANCE</text>
+<rect x="1090" y="905" width="750" height="135" rx="16" fill="#fbfefc" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="1104" y="894" width="233" height="22" rx="11" fill="#fff" stroke="#16a34a" stroke-width="1.2"/>
+<text x="1114" y="909" font-size="11.5" font-weight="700" fill="#16a34a" letter-spacing=".6">EVALUATION &amp; OBSERVABILITY</text>
+<path d="M530.0,285.0 L530.0,291.2 Q530.0,297.5 530.0,303.8 L530.0,310.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#m_ctl)"/>
+<path d="M295.0,205.0 L320.0,205.0 Q330.0,205.0 330.0,215.0 L330.0,331.0 Q330.0,341.0 340.0,341.1 L385.0,341.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M295.0,295.0 L312.0,295.0 Q322.0,295.0 322.0,305.0 L322.0,352.0 Q322.0,362.0 332.0,362.1 L385.0,362.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M295.0,385.0 L329.0,385.0 Q330.0,385.0 330.0,384.0 L330.0,384.0 Q330.0,383.0 331.0,383.0 L385.0,383.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M295.0,475.0 L320.0,475.0 Q330.0,475.0 330.0,485.0 L330.0,487.0 Q330.0,497.0 340.0,497.1 L385.0,497.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M530.0,415.0 L530.0,421.2 Q530.0,427.5 530.0,433.8 L530.0,440.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M675.0,497.5 L705.0,497.1 Q715.0,497.0 715.0,487.0 L715.0,397.0 Q715.0,387.0 725.0,387.1 L760.0,387.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1000.0,387.5 L1007.5,387.5 Q1015.0,387.5 1022.5,387.5 L1030.0,387.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1280.0,387.5 L1287.5,387.5 Q1295.0,387.5 1302.5,387.5 L1310.0,387.5" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1155.0,440.0 L1155.0,447.0 Q1155.0,454.0 1155.0,461.0 L1155.0,468.0" fill="none" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#m_fail)"/>
+<path d="M1560.0,387.5 L1567.5,387.5 Q1575.0,387.5 1582.5,387.5 L1590.0,387.5" fill="none" stroke="#047857" stroke-width="1.5" stroke-dasharray="9 4 2 4" marker-end="url(#m_sec)"/>
+<path d="M905.0,280.0 L905.0,297.5 Q905.0,307.5 895.0,307.5 L890.0,307.5 Q880.0,307.5 880.0,317.5 L880.0,335.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#m_ctl)"/>
+<path d="M1435.0,335.0 L1435.0,310.0 Q1435.0,300.0 1425.0,300.0 L1265.0,300.0 Q1255.0,300.0 1255.0,290.0 L1255.0,280.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1420.0,235.0 L1425.0,235.0 Q1430.0,235.0 1435.0,235.0 L1440.0,235.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M585.0,695.0 L591.2,695.0 Q597.5,695.0 603.8,695.0 L610.0,695.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M820.0,695.0 L826.2,695.0 Q832.5,695.0 838.8,695.0 L845.0,695.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1045.0,675.0 L1057.0,675.0 Q1057.5,675.0 1057.5,674.5 L1057.5,674.5 Q1057.5,674.0 1058.0,674.0 L1070.0,674.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1045.0,715.0 L1051.2,715.0 Q1057.5,715.0 1057.5,721.2 L1057.5,752.8 Q1057.5,759.0 1063.8,759.0 L1070.0,759.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1435.0,440.0 L1435.0,570.0 Q1435.0,580.0 1425.0,580.0 L955.0,580.0 Q945.0,580.0 945.0,590.0 L945.0,645.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1630.0,280.0 L1630.0,290.0 Q1630.0,300.0 1640.0,300.0 L1825.0,300.0 Q1835.0,300.0 1835.0,310.0 L1835.0,590.0 Q1835.0,600.0 1825.0,600.0 L1302.0,600.0 Q1292.0,600.0 1292.0,610.0 L1292.0,753.0 Q1292.0,759.0 1286.0,759.0 L1280.0,759.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1280.0,674.0 L1292.0,674.0 Q1292.5,674.0 1292.5,674.5 L1292.5,674.5 Q1292.5,675.0 1293.0,675.0 L1305.0,675.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1280.0,759.0 L1286.2,759.0 Q1292.5,759.0 1292.5,752.8 L1292.5,721.2 Q1292.5,715.0 1298.8,715.0 L1305.0,715.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1495.0,675.0 L1505.5,675.0 Q1507.5,675.0 1507.5,673.0 L1507.5,673.0 Q1507.5,671.0 1509.5,671.0 L1520.0,671.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M1495.0,715.0 L1501.2,715.0 Q1507.5,715.0 1507.5,721.2 L1507.5,769.8 Q1507.5,776.0 1513.8,776.0 L1520.0,776.0" fill="none" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#m_fail)"/>
+<path d="M1670.0,712.0 L1670.0,840.0 Q1670.0,850.0 1660.0,850.0 L495.0,850.0 Q485.0,850.0 485.0,840.0 L485.0,745.0" fill="none" stroke="#334155" stroke-width="1.9" stroke-dasharray="" marker-end="url(#m_data)"/>
+<path d="M595.0,979.0 L600.0,979.0 Q605.0,979.0 610.0,979.0 L615.0,979.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#m_ctl)" marker-start="url(#m_ctl)"/>
+<path d="M1360.0,979.0 L1365.0,979.0 Q1370.0,979.0 1375.0,979.0 L1380.0,979.0" fill="none" stroke="#16a34a" stroke-width="1.7" stroke-dasharray="2 4" marker-end="url(#m_obs)"/>
+<path d="M1400.0,745.0 L1400.0,880.0 Q1400.0,890.0 1390.0,890.0 L1245.0,890.0 Q1235.0,890.0 1235.0,900.0 L1235.0,933.0" fill="none" stroke="#16a34a" stroke-width="1.7" stroke-dasharray="2 4" marker-end="url(#m_obs)"/>
+<rect x="50" y="170" width="245" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="50" y="178" width="4" height="54" rx="2" fill="#2563eb"/>
+<text x="64" y="193" font-size="14" font-weight="700" fill="#0f172a">Crossref API</text>
+<text x="64" y="212" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">DOI metadata · polite pool</text>
+<rect x="50" y="260" width="245" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="50" y="268" width="4" height="54" rx="2" fill="#2563eb"/>
+<text x="64" y="283" font-size="14" font-weight="700" fill="#0f172a">Europe PMC API</text>
+<text x="64" y="302" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">open-access filtered</text>
+<rect x="50" y="350" width="245" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="50" y="358" width="4" height="54" rx="2" fill="#2563eb"/>
+<text x="64" y="373" font-size="14" font-weight="700" fill="#0f172a">OpenAlex API</text>
+<text x="64" y="392" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">works · concepts</text>
+<rect x="50" y="440" width="245" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="50" y="448" width="4" height="54" rx="2" fill="#2563eb"/>
+<text x="64" y="463" font-size="14" font-weight="700" fill="#0f172a">Runbook corpus</text>
+<text x="64" y="482" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">JSON manifest + config</text>
+<rect x="385" y="195" width="290" height="90" rx="10" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="385" y="203" width="4" height="74" rx="2" fill="#6d28d9"/>
+<text x="399" y="218" font-size="14" font-weight="700" fill="#0f172a">Source manifest (config)</text>
+<text x="399" y="237" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">endpoints · page caps · filters</text>
+<text x="399" y="253" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">contact e-mail · date window</text>
+<rect x="385" y="310" width="290" height="105" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="385" y="318" width="4" height="89" rx="2" fill="#0891b2"/>
+<text x="399" y="333" font-size="14" font-weight="700" fill="#0f172a">Bounded fetcher</text>
+<text x="399" y="352" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">cursor bookmarks (resumable)</text>
+<text x="399" y="368" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">max pages · rate-limit backoff</text>
+<text x="399" y="384" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">no abstracts / PDFs stored</text>
+<path d="M385,449 a145.0,9 0 0 1 290,0 v97 a145.0,9 0 0 1 -290,0 z" fill="#ecfeff" stroke="#0891b2" stroke-width="1.8" filter="url(#sh)"/>
+<ellipse cx="530.0" cy="449" rx="145.0" ry="9" fill="#ecfeff" stroke="#0891b2" stroke-width="1.8"/>
+<text x="399" y="474" font-size="14" font-weight="700" fill="#0f172a">UC Volume · raw pages</text>
+<text x="399" y="493" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">JSON page per request</text>
+<text x="399" y="509" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">SHA-256 + bytes manifest</text>
+<text x="399" y="525" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">immutable, replayable</text>
+<rect x="740" y="190" width="330" height="90" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="740" y="198" width="4" height="74" rx="2" fill="#ea580c"/>
+<text x="754" y="213" font-size="14" font-weight="700" fill="#0f172a">Spark ingestion notebooks</text>
+<text x="754" y="232" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">01 document ingestion · 03 scholarly lakehouse</text>
+<text x="754" y="248" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Asset Bundle job · job cluster</text>
+<rect x="1018" y="181" width="44" height="18" rx="9" fill="#ea580c"/><text x="1040.0" y="194" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">BATCH</text>
+<rect x="1090" y="190" width="330" height="90" rx="10" fill="#fdf2f8" stroke="#be185d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1090" y="198" width="4" height="74" rx="2" fill="#be185d"/>
+<text x="1104" y="213" font-size="14" font-weight="700" fill="#0f172a">Embedding job</text>
+<text x="1104" y="232" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">provider-independent interface</text>
+<text x="1104" y="248" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">hash vectors offline · Azure OpenAI adapter</text>
+<rect x="1344" y="181" width="68" height="18" rx="9" fill="#be185d"/><text x="1378.0" y="194" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">PLUGGABLE</text>
+<path d="M1440,199 a190.0,9 0 0 1 380,0 v72 a190.0,9 0 0 1 -380,0 z" fill="#fdf2f8" stroke="#be185d" stroke-width="1.8" filter="url(#sh)"/>
+<ellipse cx="1630.0" cy="199" rx="190.0" ry="9" fill="#fdf2f8" stroke="#be185d" stroke-width="1.8"/>
+<text x="1454" y="224" font-size="14" font-weight="700" fill="#0f172a">Vector index</text>
+<text x="1454" y="243" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">local normalized vectors (default)</text>
+<text x="1454" y="259" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Azure AI Search · Bicep free tier (optional)</text>
+<path d="M760,344 a120.0,9 0 0 1 240,0 v87 a120.0,9 0 0 1 -240,0 z" fill="#fff7ed" stroke="#b45309" stroke-width="1.8" filter="url(#sh)"/>
+<ellipse cx="880.0" cy="344" rx="120.0" ry="9" fill="#fff7ed" stroke="#b45309" stroke-width="1.8"/>
+<text x="774" y="369" font-size="14" font-weight="700" fill="#0f172a">Bronze</text>
+<text x="774" y="388" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">raw API records</text>
+<text x="774" y="404" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">source + page provenance</text>
+<path d="M1030,344 a125.0,9 0 0 1 250,0 v87 a125.0,9 0 0 1 -250,0 z" fill="#f8fafc" stroke="#475569" stroke-width="1.8" filter="url(#sh)"/>
+<ellipse cx="1155.0" cy="344" rx="125.0" ry="9" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+<text x="1044" y="369" font-size="14" font-weight="700" fill="#0f172a">Silver</text>
+<text x="1044" y="388" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">record quality checks</text>
+<text x="1044" y="404" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">DOI dedupe across sources</text>
+<path d="M1310,344 a125.0,9 0 0 1 250,0 v87 a125.0,9 0 0 1 -250,0 z" fill="#fefce8" stroke="#a16207" stroke-width="1.8" filter="url(#sh)"/>
+<ellipse cx="1435.0" cy="344" rx="125.0" ry="9" fill="#fefce8" stroke="#a16207" stroke-width="1.8"/>
+<text x="1324" y="369" font-size="14" font-weight="700" fill="#0f172a">Gold</text>
+<text x="1324" y="388" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">chunks + term index</text>
+<text x="1324" y="404" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">publication / term metrics</text>
+<rect x="1590" y="335" width="210" height="105" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1590" y="343" width="4" height="89" rx="2" fill="#047857"/>
+<text x="1604" y="358" font-size="14" font-weight="700" fill="#0f172a">UC governance</text>
+<text x="1604" y="377" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">post-run table tags</text>
+<text x="1604" y="393" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">source licence + owner</text>
+<rect x="1030" y="468" width="250" height="75" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1030" y="476" width="4" height="59" rx="2" fill="#dc2626"/>
+<text x="1044" y="491" font-size="14" font-weight="700" fill="#0f172a">Rejected records</text>
+<text x="1044" y="510" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">reason + source page hash</text>
+<rect x="385" y="645" width="200" height="100" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="385" y="653" width="4" height="84" rx="2" fill="#2563eb"/>
+<text x="399" y="668" font-size="14" font-weight="700" fill="#0f172a">Caller</text>
+<text x="399" y="687" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">question</text>
+<text x="399" y="703" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">+ identity token</text>
+<rect x="610" y="645" width="210" height="100" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="610" y="653" width="4" height="84" rx="2" fill="#047857"/>
+<text x="624" y="668" font-size="14" font-weight="700" fill="#0f172a">Trusted scope service</text>
+<text x="624" y="687" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">allowed_sources from</text>
+<text x="624" y="703" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">identity, never from caller</text>
+<rect x="845" y="645" width="200" height="100" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="845" y="653" width="4" height="84" rx="2" fill="#047857"/>
+<text x="859" y="668" font-size="14" font-weight="700" fill="#0f172a">Pre-filter corpus</text>
+<text x="859" y="687" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">only permitted sources</text>
+<text x="859" y="703" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">are ever ranked</text>
+<rect x="1070" y="640" width="210" height="68" rx="10" fill="#fdf2f8" stroke="#be185d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1070" y="648" width="4" height="52" rx="2" fill="#be185d"/>
+<text x="1084" y="663" font-size="14" font-weight="700" fill="#0f172a">Lexical (BM25-style)</text>
+<text x="1084" y="682" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">exact terms · IDs</text>
+<rect x="1070" y="725" width="210" height="68" rx="10" fill="#fdf2f8" stroke="#be185d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1070" y="733" width="4" height="52" rx="2" fill="#be185d"/>
+<text x="1084" y="748" font-size="14" font-weight="700" fill="#0f172a">Vector (cosine)</text>
+<text x="1084" y="767" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">paraphrase · min 0.2</text>
+<rect x="1305" y="645" width="190" height="100" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1305" y="653" width="4" height="84" rx="2" fill="#7c3aed"/>
+<text x="1319" y="668" font-size="14" font-weight="700" fill="#0f172a">RRF fusion</text>
+<text x="1319" y="687" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">k = 60 · top-k</text>
+<text x="1319" y="703" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">no score tuning</text>
+<rect x="1520" y="630" width="300" height="82" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1520" y="638" width="4" height="66" rx="2" fill="#7c3aed"/>
+<text x="1534" y="653" font-size="14" font-weight="700" fill="#0f172a">Cited answer</text>
+<text x="1534" y="672" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">extractive · every claim has a source</text>
+<rect x="1520" y="735" width="300" height="82" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1520" y="743" width="4" height="66" rx="2" fill="#dc2626"/>
+<text x="1534" y="758" font-size="14" font-weight="700" fill="#0f172a">Abstain</text>
+<text x="1534" y="777" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">no supporting passage → no answer</text>
+<rect x="385" y="933" width="210" height="92" rx="10" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="385" y="941" width="4" height="76" rx="2" fill="#6d28d9"/>
+<text x="399" y="956" font-size="14" font-weight="700" fill="#0f172a">Asset Bundle</text>
+<text x="399" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">jobs · dev → prod</text>
+<text x="399" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">workspace bootstrap</text>
+<rect x="615" y="933" width="210" height="92" rx="10" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="615" y="941" width="4" height="76" rx="2" fill="#6d28d9"/>
+<text x="629" y="956" font-size="14" font-weight="700" fill="#0f172a">GitHub Actions</text>
+<text x="629" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">31 pytest tests</text>
+<text x="629" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">eval JSON as artifact</text>
+<rect x="845" y="933" width="200" height="92" rx="10" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="845" y="941" width="4" height="76" rx="2" fill="#6d28d9"/>
+<text x="859" y="956" font-size="14" font-weight="700" fill="#0f172a">Bicep (optional)</text>
+<text x="859" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Azure AI Search</text>
+<text x="859" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">free tier</text>
+<rect x="1110" y="933" width="250" height="92" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1110" y="941" width="4" height="76" rx="2" fill="#15803d"/>
+<text x="1124" y="956" font-size="14" font-weight="700" fill="#0f172a">Offline evaluation</text>
+<text x="1124" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">recall@k · MRR</text>
+<text x="1124" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">negatives · leakage</text>
+<rect x="1380" y="933" width="210" height="92" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1380" y="941" width="4" height="76" rx="2" fill="#15803d"/>
+<text x="1394" y="956" font-size="14" font-weight="700" fill="#0f172a">Release gate</text>
+<text x="1394" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">fail CI on recall drop</text>
+<text x="1394" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">or any leaked passage</text>
+<rect x="1610" y="933" width="210" height="92" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8" filter="url(#sh)"/>
+<rect x="1610" y="941" width="4" height="76" rx="2" fill="#15803d"/>
+<text x="1624" y="956" font-size="14" font-weight="700" fill="#0f172a">Provenance log</text>
+<text x="1624" y="975" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">hash + bytes per input</text>
+<text x="1624" y="991" font-size="12" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">answer → source trace</text>
+<rect x="319.0" y="249.0" width="22.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="330.0" cy="260.0" r="8.5" fill="#334155"/><text x="330.0" y="264.0" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<rect x="473.6" y="416.5" width="112.8" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="484.6" cy="427.5" r="8.5" fill="#334155"/><text x="484.6" y="431.5" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="497.6" y="431.5" font-size="11" fill="#334155">page + SHA-256</text>
+<rect x="704.0" y="429.0" width="22.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="715.0" cy="440.0" r="8.5" fill="#334155"/><text x="715.0" y="444.0" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<rect x="1004.0" y="376.5" width="22.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="1015.0" cy="387.5" r="8.5" fill="#334155"/><text x="1015.0" y="391.5" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+<rect x="1284.0" y="376.5" width="22.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="1295.0" cy="387.5" r="8.5" fill="#334155"/><text x="1295.0" y="391.5" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+<rect x="919.1" y="305.0" width="41.8" height="22" rx="11" fill="#ffffff" stroke="#7c3aed" stroke-width="1" opacity=".97"/>
+<text x="925.1" y="320.0" font-size="11" fill="#334155">runs</text>
+<rect x="1313.4" y="289.0" width="63.2" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<circle cx="1324.4" cy="300.0" r="8.5" fill="#334155"/><text x="1324.4" y="304.0" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+<text x="1337.4" y="304.0" font-size="11" fill="#334155">chunks</text>
+<rect x="585.5" y="684.0" width="24.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="586.5" y="686.0" width="22" height="18" rx="9" fill="#334155"/><text x="597.5" y="698.5" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q1</text>
+<rect x="820.5" y="684.0" width="24.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="821.5" y="686.0" width="22" height="18" rx="9" fill="#334155"/><text x="832.5" y="698.5" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q2</text>
+<rect x="1045.5" y="663.5" width="24.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="1046.5" y="665.5" width="22" height="18" rx="9" fill="#334155"/><text x="1057.5" y="678.0" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q3</text>
+<rect x="1060.5" y="577.0" width="79.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<text x="1066.5" y="592.0" font-size="11" fill="#334155">term index</text>
+<rect x="1804.8" y="439.0" width="60.4" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<text x="1810.8" y="454.0" font-size="11" fill="#334155">vectors</text>
+<rect x="1280.5" y="663.5" width="24.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="1281.5" y="665.5" width="22" height="18" rx="9" fill="#334155"/><text x="1292.5" y="678.0" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q4</text>
+<rect x="1495.5" y="662.0" width="24.0" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="1496.5" y="664.0" width="22" height="18" rx="9" fill="#334155"/><text x="1507.5" y="676.5" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q5</text>
+<rect x="1008.7" y="839.0" width="142.6" height="22" rx="11" fill="#ffffff" stroke="#334155" stroke-width="1" opacity=".97"/>
+<rect x="1009.7" y="841.0" width="22" height="18" rx="9" fill="#334155"/><text x="1020.7" y="853.5" font-size="9.5" font-weight="800" fill="#fff" text-anchor="middle">Q6</text>
+<text x="1036.7" y="854.0" font-size="11" fill="#334155">answer + citations</text>
+<rect x="1220.2" y="879.0" width="159.6" height="22" rx="11" fill="#ffffff" stroke="#16a34a" stroke-width="1" opacity=".97"/>
+<text x="1226.2" y="894.0" font-size="11" fill="#334155">rankings scored offline</text>
+<text x="50" y="560" font-size="11.5" fill="#0f172a" font-weight="700">QUERY PATH (Q1 → Q7)</text>
+<text x="50" y="580" font-size="11" fill="#64748b" font-weight="400">Q1  caller sends question + identity</text>
+<text x="50" y="597" font-size="11" fill="#64748b" font-weight="400">Q2  trusted service resolves allowed_sources</text>
+<text x="50" y="614" font-size="11" fill="#64748b" font-weight="400">Q3  corpus filtered BEFORE any ranking</text>
+<text x="50" y="631" font-size="11" fill="#64748b" font-weight="400">Q4  BM25-style + cosine (min score 0.2)</text>
+<text x="50" y="648" font-size="11" fill="#64748b" font-weight="400">Q5  reciprocal rank fusion, k = 60</text>
+<text x="50" y="665" font-size="11" fill="#64748b" font-weight="400">Q6  extractive answer with citations …</text>
+<text x="50" y="682" font-size="11" fill="#64748b" font-weight="400">Q7  … or abstain when no evidence</text>
+<text x="50" y="716" font-size="11.5" fill="#0f172a" font-weight="700">INGEST PATH (1 → 6)</text>
+<text x="50" y="736" font-size="11" fill="#64748b" font-weight="400">bounded pages · cursor bookmarks</text>
+<text x="50" y="753" font-size="11" fill="#64748b" font-weight="400">SHA-256 manifest per page</text>
+<text x="50" y="770" font-size="11" fill="#64748b" font-weight="400">DOI dedupe across 3 sources</text>
+<text x="50" y="787" font-size="11" fill="#64748b" font-weight="400">chunk 50 words, 10 overlap</text>
+<text x="36" y="1084" font-size="11.5" font-weight="700" fill="#0f172a">LEGEND</text>
+<line x1="106" y1="1080" x2="140" y2="1080" stroke="#334155" stroke-width="2.3" stroke-dasharray=""/>
+<text x="148" y="1084" font-size="11.5" fill="#475569">data flow</text>
+<line x1="237.6" y1="1080" x2="271.6" y2="1080" stroke="#7c3aed" stroke-width="2.0" stroke-dasharray="7 5"/>
+<text x="279.6" y="1084" font-size="11.5" fill="#475569">control / orchestration</text>
+<line x1="458.8" y1="1080" x2="492.8" y2="1080" stroke="#dc2626" stroke-width="2.1" stroke-dasharray="6 4"/>
+<text x="500.8" y="1084" font-size="11.5" fill="#475569">failure &amp; recovery path</text>
+<line x1="680.0" y1="1080" x2="714.0" y2="1080" stroke="#16a34a" stroke-width="2.1" stroke-dasharray="2 4"/>
+<text x="722.0" y="1084" font-size="11.5" fill="#475569">telemetry</text>
+<line x1="811.6" y1="1080" x2="845.6" y2="1080" stroke="#047857" stroke-width="1.9" stroke-dasharray="9 4 2 4"/>
+<text x="853.6" y="1084" font-size="11.5" fill="#475569">identity &amp; governance</text>
+<circle cx="1028.0" cy="1080" r="8.5" fill="#334155"/><text x="1028.0" y="1084" font-size="10.5" font-weight="800" fill="#fff" text-anchor="middle">1</text><text x="1042.0" y="1084" font-size="11.5" fill="#475569">step in the numbered request / data path</text>
+</svg>

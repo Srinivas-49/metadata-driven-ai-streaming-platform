@@ -14,13 +14,15 @@
 ![Tests](https://img.shields.io/badge/tests-31%20passing-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[Architecture](#architecture) · [Results](#evaluation-results) · [Quick start](#quick-start) · [Real-data track](#real-data-track-scholarly-metadata) · [Design decisions](#design-decisions)
+[System design](docs/SYSTEM_DESIGN.md) · [Architecture](#architecture) · [Results](#evaluation-results) · [Quick start](#quick-start) · [Real-data track](#real-data-track-scholarly-metadata) · [Design decisions](#design-decisions)
 
 </div>
 
 <p align="center">
-  <img src="docs/images/architecture.svg" alt="Metadata-driven retrieval platform architecture" width="100%"/>
+  <img src="docs/images/system_design.svg" alt="System design" width="100%"/>
 </p>
+
+> 📐 **[Read the full system design →](docs/SYSTEM_DESIGN.md)**: TL;DR, requirements and SLOs, capacity planning, consistency model, failure-mode analysis, threat model, scaling roadmap and design trade-offs.
 
 ## At a glance
 
@@ -31,6 +33,8 @@
 | **Evidence** | **31 automated tests** run in GitHub Actions. The offline evaluation reports **recall@k 1.0, MRR 1.0, 0 false positives on negative queries and 0 unauthorised evidence returned**, and CI publishes the evaluation JSON as a build artifact. These are small fixture measurements that prove the evaluation harness works; they are not a claim about production LLM quality. |
 
 ## Architecture
+
+<p align="center"><img src="docs/images/architecture.svg" alt="Pipeline view" width="100%"/></p>
 
 | Stage | What happens | Code |
 |---|---|---|

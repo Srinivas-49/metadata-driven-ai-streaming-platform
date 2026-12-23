@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 665" width="1560" height="665" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/></filter></defs>
+<rect width="1560" height="665" fill="#ffffff"/>
+<text x="40" y="62" font-size="34" font-weight="800" fill="#0f172a">Metadata-Driven Retrieval Platform</text>
+<text x="710" y="62" font-size="18" fill="#64748b">Delta lakehouse + hybrid search + cited answers</text>
+<text x="40.0" y="130" font-size="13" font-weight="700" letter-spacing="1.2" fill="#2563eb">SOURCES</text>
+<text x="421.5" y="130" font-size="13" font-weight="700" letter-spacing="1.2" fill="#b45309">LAKEHOUSE (DELTA)</text>
+<text x="803.0" y="130" font-size="13" font-weight="700" letter-spacing="1.2" fill="#db2777">RETRIEVAL</text>
+<text x="1184.5" y="130" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7c3aed">ANSWER</text>
+<path d="M375.5,201.0 C397.5,201.0 397.5,201.0 419.5,201.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M375.5,313.0 C397.5,313.0 397.5,201.0 419.5,201.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M375.5,425.0 C397.5,425.0 397.5,201.0 419.5,201.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M757.0,425.0 C779.0,425.0 779.0,201.0 801.0,201.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M757.0,425.0 C779.0,425.0 779.0,303.5 801.0,303.5" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1138.5,415.5 C1160.5,415.5 1160.5,257.0 1182.5,257.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1138.5,303.5 C1160.5,303.5 1160.5,257.0 1182.5,257.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1138.5,201.0 C1160.5,201.0 1160.5,257.0 1182.5,257.0" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1138.5,415.5 C1160.5,415.5 1160.5,359.5 1182.5,359.5" fill="none" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="40.0" y="154.0" width="335.5" height="94.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" filter="url(#sh)"/>
+<rect x="40.0" y="154.0" width="5" height="94.0" rx="2" fill="#2563eb"/>
+<text x="58.0" y="184.0" font-size="16.5" font-weight="700" fill="#0f172a">Crossref API</text>
+<text x="58.0" y="208.0" font-size="13.5" fill="#475569">DOI work metadata</text>
+<text x="58.0" y="227.0" font-size="13.5" fill="#475569">cursor bookmarks</text>
+<rect x="40.0" y="266.0" width="335.5" height="94.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" filter="url(#sh)"/>
+<rect x="40.0" y="266.0" width="5" height="94.0" rx="2" fill="#2563eb"/>
+<text x="58.0" y="296.0" font-size="16.5" font-weight="700" fill="#0f172a">Europe PMC / OpenAlex</text>
+<text x="58.0" y="320.0" font-size="13.5" fill="#475569">open-access filtered records</text>
+<text x="58.0" y="339.0" font-size="13.5" fill="#475569">source provenance kept</text>
+<rect x="40.0" y="378.0" width="335.5" height="94.0" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2" filter="url(#sh)"/>
+<rect x="40.0" y="378.0" width="5" height="94.0" rx="2" fill="#2563eb"/>
+<text x="58.0" y="408.0" font-size="16.5" font-weight="700" fill="#0f172a">Runbook corpus</text>
+<text x="58.0" y="432.0" font-size="13.5" fill="#475569">JSON manifest + config</text>
+<text x="58.0" y="451.0" font-size="13.5" fill="#475569">metadata-driven ingestion</text>
+<rect x="421.5" y="154.0" width="335.5" height="94.0" rx="10" fill="#fff7ed" stroke="#b45309" stroke-width="2" filter="url(#sh)"/>
+<rect x="421.5" y="154.0" width="5" height="94.0" rx="2" fill="#b45309"/>
+<text x="439.5" y="184.0" font-size="16.5" font-weight="700" fill="#0f172a">Bronze</text>
+<text x="439.5" y="208.0" font-size="13.5" fill="#475569">raw API pages</text>
+<text x="439.5" y="227.0" font-size="13.5" fill="#475569">SHA-256 page manifests</text>
+<rect x="421.5" y="266.0" width="335.5" height="94.0" rx="10" fill="#fff7ed" stroke="#b45309" stroke-width="2" filter="url(#sh)"/>
+<rect x="421.5" y="266.0" width="5" height="94.0" rx="2" fill="#b45309"/>
+<text x="439.5" y="296.0" font-size="16.5" font-weight="700" fill="#0f172a">Silver</text>
+<text x="439.5" y="320.0" font-size="13.5" fill="#475569">record quality checks</text>
+<text x="439.5" y="339.0" font-size="13.5" fill="#475569">DOI deduplication across sources</text>
+<rect x="421.5" y="378.0" width="335.5" height="94.0" rx="10" fill="#fff7ed" stroke="#b45309" stroke-width="2" filter="url(#sh)"/>
+<rect x="421.5" y="378.0" width="5" height="94.0" rx="2" fill="#b45309"/>
+<text x="439.5" y="408.0" font-size="16.5" font-weight="700" fill="#0f172a">Gold</text>
+<text x="439.5" y="432.0" font-size="13.5" fill="#475569">chunks + term index</text>
+<text x="439.5" y="451.0" font-size="13.5" fill="#475569">publication / term metrics</text>
+<rect x="803.0" y="163.5" width="335.5" height="75.0" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2" filter="url(#sh)"/>
+<rect x="803.0" y="163.5" width="5" height="75.0" rx="2" fill="#db2777"/>
+<text x="821.0" y="193.5" font-size="16.5" font-weight="700" fill="#0f172a">Lexical search</text>
+<text x="821.0" y="217.5" font-size="13.5" fill="#475569">BM25-style term scoring</text>
+<rect x="803.0" y="256.5" width="335.5" height="94.0" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2" filter="url(#sh)"/>
+<rect x="803.0" y="256.5" width="5" height="94.0" rx="2" fill="#db2777"/>
+<text x="821.0" y="286.5" font-size="16.5" font-weight="700" fill="#0f172a">Vector search</text>
+<text x="821.0" y="310.5" font-size="13.5" fill="#475569">embedding cosine similarity</text>
+<text x="821.0" y="329.5" font-size="13.5" fill="#475569">provider-independent</text>
+<rect x="803.0" y="368.5" width="335.5" height="94.0" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2" filter="url(#sh)"/>
+<rect x="803.0" y="368.5" width="5" height="94.0" rx="2" fill="#db2777"/>
+<text x="821.0" y="398.5" font-size="16.5" font-weight="700" fill="#0f172a">Trusted allowlist</text>
+<text x="821.0" y="422.5" font-size="13.5" fill="#475569">access scope supplied by</text>
+<text x="821.0" y="441.5" font-size="13.5" fill="#475569">a trusted service</text>
+<rect x="1184.5" y="219.5" width="335.5" height="75.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" filter="url(#sh)"/>
+<rect x="1184.5" y="219.5" width="5" height="75.0" rx="2" fill="#7c3aed"/>
+<text x="1202.5" y="249.5" font-size="16.5" font-weight="700" fill="#0f172a">Reciprocal rank fusion</text>
+<text x="1202.5" y="273.5" font-size="13.5" fill="#475569">RRF (k = 60) merges rankings</text>
+<rect x="1184.5" y="312.5" width="335.5" height="94.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" filter="url(#sh)"/>
+<rect x="1184.5" y="312.5" width="5" height="94.0" rx="2" fill="#7c3aed"/>
+<text x="1202.5" y="342.5" font-size="16.5" font-weight="700" fill="#0f172a">Cited answer or abstain</text>
+<text x="1202.5" y="366.5" font-size="13.5" fill="#475569">extractive, source-cited</text>
+<text x="1202.5" y="385.5" font-size="13.5" fill="#475569">no evidence → no answer</text>
+<rect x="40.0" y="512.0" width="477.3" height="113.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2" filter="url(#sh)"/>
+<rect x="40.0" y="512.0" width="5" height="113.0" rx="2" fill="#dc2626"/>
+<text x="58.0" y="542.0" font-size="16.5" font-weight="700" fill="#0f172a">Evaluation</text>
+<text x="58.0" y="566.0" font-size="13.5" fill="#475569">recall, reciprocal rank, negative queries</text>
+<text x="58.0" y="585.0" font-size="13.5" fill="#475569">access-scope leakage checks</text>
+<text x="58.0" y="604.0" font-size="13.5" fill="#475569">CI publishes evaluation JSON</text>
+<rect x="541.3" y="512.0" width="477.3" height="113.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2" filter="url(#sh)"/>
+<rect x="541.3" y="512.0" width="5" height="113.0" rx="2" fill="#059669"/>
+<text x="559.3" y="542.0" font-size="16.5" font-weight="700" fill="#0f172a">Platform</text>
+<text x="559.3" y="566.0" font-size="13.5" fill="#475569">Databricks notebooks + Asset Bundle</text>
+<text x="559.3" y="585.0" font-size="13.5" fill="#475569">Unity Catalog Volumes, post-run tags</text>
+<text x="559.3" y="604.0" font-size="13.5" fill="#475569">31 pytest tests in GitHub Actions</text>
+<rect x="1042.7" y="512.0" width="477.3" height="113.0" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" filter="url(#sh)"/>
+<rect x="1042.7" y="512.0" width="5" height="113.0" rx="2" fill="#7c3aed"/>
+<text x="1060.7" y="542.0" font-size="16.5" font-weight="700" fill="#0f172a">Optional adapters</text>
+<text x="1060.7" y="566.0" font-size="13.5" fill="#475569">Azure AI Search (Bicep, free tier)</text>
+<text x="1060.7" y="585.0" font-size="13.5" fill="#475569">Azure OpenAI + LangChain examples</text>
+<text x="1060.7" y="604.0" font-size="13.5" fill="#475569">kept outside the offline core</text>
+</svg>
